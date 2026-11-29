@@ -1,0 +1,7 @@
+bin/
+*.class
+.idea/
+.vscode/
+.DS_Store
+
+resultados_teste/
